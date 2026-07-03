@@ -1,7 +1,7 @@
 {
     "name": "polybar-guitar",
     "vendorId": "0x4C4B",
-    "productId": "0x4643",
+    "productId": "0x4644",
     "lighting": "none",
     "matrix": {
         "rows": 1,
