@@ -1,6 +1,6 @@
 [keyboard]
-name = "polybar-guitar-renegade"
-product_name = "polybar-guitar-renegade"
+name = "polybar-renegade"
+product_name = "polybar-renegade"
 vendor_id = 0x4c4b
 product_id = 0x4644
 manufacturer = "RMK"
